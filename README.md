@@ -40,7 +40,12 @@ The site is available in **English and Spanish** and is designed to work across 
 
 ## Development
 
-The project was developed and maintained by **Israel Garcia Real** as a practical web development project.
+The project was originally developed by **Israel Garcia Real**
+in late 2025 as a final assignment for a Website Development
+course at Laurea University of Applied Sciences.
+
+In January 2026, the project transitioned from an academic
+assignment towards a publicly accessible official artist website.
 
 It provided hands-on experience with responsive web design, HTML and CSS structure, JavaScript interaction, multilingual content, Git version control, GitHub Pages, and custom-domain deployment.
 
@@ -49,6 +54,24 @@ It provided hands-on experience with responsive web design, HTML and CSS structu
 Website content and media relate to Guillermo Jacome and his musical career.
 
 Background images and other visual resources include material from Unsplash, Pexels, and Pixabay where indicated on the website.
+
+## Copyright and Licensing
+
+Copyright © 2025–2026 Israel Garcia Real. All Rights Reserved.
+
+The developer's original source code, website design and
+technical documentation are protected by copyright.
+
+Artist content, photographs, music, recordings, promotional
+materials and other third-party resources remain subject to
+the rights of their respective owners.
+
+External libraries retain their original licenses.
+
+This public repository is maintained for website deployment,
+documentation, educational and portfolio purposes.
+
+For further information, see [COPYRIGHT.md](COPYRIGHT.md).
 
 ## AI Disclosure
 
